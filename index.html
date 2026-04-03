@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bukky Real Estate</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: 'Montserrat', sans-serif; }
+    body { line-height:1.6; scroll-behavior: smooth; background-color:#fefefe; }
+
+    header {
+      background:#2c3e50;
+      color:#fff;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    nav ul { list-style:none; display:flex; gap:20px; }
+    nav a { color:#fff; text-decoration:none; font-weight:700; transition: 0.3s; }
+    nav a:hover { color:#ff4081; }
+
+    .hero {
+      background:url('https://images.nigeriapropertycentre.com/properties/images/3359635/0699ec81fae9f1-exquisite-2-bedroom-apartment-for-rent-lekki-lagos.jpg') no-repeat center/cover;
+      color:white;
+      text-align:center;
+      padding:140px 20px;
+    }
+
+    .hero h1 { font-size:3rem; margin-bottom:15px; text-shadow:2px 2px 5px rgba(0,0,0,0.6); }
+    .hero p { margin-bottom:25px; font-size:1.2rem; text-shadow:1px 1px 4px rgba(0,0,0,0.5); }
+
+    .btn {
+      background:#ff4081;
+      color:#fff;
+      padding:14px 30px;
+      border:none;
+      border-radius:8px;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover { background:#e91e63; }
+
+    .features, .testimonials, .contact { padding:70px 20px; text-align:center; }
+
+    .features-grid {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+      gap:25px;
+      margin-top:40px;
+    }
+
+    .feature {
+      border:1px solid #eee;
+      padding:25px;
+      border-radius:12px;
+      background-color:#fff;
+      box-shadow:0 4px 8px rgba(0,0,0,0.05);
+      transition: transform 0.3s;
+    }
+
+    .feature:hover { transform: translateY(-5px); }
+
+    .feature img { width:100%; border-radius:12px; margin-bottom:15px; }
+
+    .testimonial-grid {
+      display:flex;
+      flex-wrap:wrap;
+      gap:25px;
+      justify-content:center;
+      margin-top:40px;
+    }
+
+    .testimonial {
+      background:#fff;
+      padding:25px;
+      border-radius:12px;
+      max-width:320px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.05);
+      transition: transform 0.3s;
+    }
+
+    .testimonial:hover { transform: translateY(-5px); }
+
+    .testimonial img {
+      width:70px;
+      height:70px;
+      border-radius:50%;
+      margin-bottom:12px;
+    }
+
+    footer {
+      background:#2c3e50;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+    }
+
+    @media(max-width:768px){
+      .hero h1{ font-size:2rem; }
+      nav ul { flex-direction: column; gap:12px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>Bukky Real Estate</h2>
+  <nav>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#features">Highlights</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="hero">
+  <h1>Bukky Premium Residences</h1>
+  <p>Experience the pinnacle of modern living in Nigeria's most desirable mainland locations.</p>
+  <button class="btn">Book a Visit</button>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <h2>Our Core Advantages</h2>
+  <div class="features-grid">
+    <div class="feature">
+      <img src="https://images.privateproperty.com.ng/large/tastefully-finished-2-bedroom-luxury-flat-in-built-iNReZ4uDaE5jdtNLqOct.jpg" alt="Prime Mainland Location">
+      <h3>Prime Mainland Location</h3>
+      <p>Safe, vibrant community with excellent access to schools, markets, and transportation.</p>
+    </div>
+    <div class="feature">
+      <img src="https://images.nigeriapropertycentre.com/properties/images/2281513/0673657dbc6f63-3-bedroom-luxury-apartments-for-rent-ikoyi-lagos.png" alt="Modern Interiors">
+      <h3>Modern Interiors</h3>
+      <p>Fresh and luxurious interiors tailored for sophisticated living.</p>
+    </div>
+    <div class="feature">
+      <img src="https://www.superiteafrica.com/uploads/blog/1748769096IMG_7333.JPG" alt="Premium Amenities">
+      <h3>Premium Amenities</h3>
+      <p>Swimming pools, gyms, gardens, and 24/7 security for ultimate comfort.</p>
+    </div>
+    <div class="feature">
+      <img src="https://images.nigeriapropertycentre.com/properties/images/thumbs/3315538/06979fa16202f3-block-of-24-flats-plus-penthouses-block-of-flats-for-sale-banana-island-ikoyi-lagos.png" alt="Smart Investment">
+      <h3>Smart Investment</h3>
+      <p>Exceptional returns and property appreciation in Nigeria's most sought-after areas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <h2>What Our Clients Say</h2>
+  <div class="testimonial-grid">
+    <div class="testimonial">
+      <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Client Photo">
+      <p>⭐⭐⭐⭐⭐</p>
+      <p>"Beautiful property with modern designs. I love my new home!"</p>
+      <strong>- Aisha Bello</strong>
+    </div>
+    <div class="testimonial">
+      <img src="https://randomuser.me/api/portraits/men/72.jpg" alt="Client Photo">
+      <p>⭐⭐⭐⭐</p>
+      <p>"Excellent amenities and great location. Highly recommend Bukky Real Estate."</p>
+      <strong>- Chinedu Okafor</strong>
+    </div>
+    <div class="testimonial">
+      <img src="https://randomuser.me/api/portraits/women/75.jpg" alt="Client Photo">
+      <p>⭐⭐⭐⭐⭐</p>
+      <p>"Best investment I’ve made. The team is professional and reliable."</p>
+      <strong>- Funke Adeyemi</strong>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2>Contact Bukky Real Estate</h2>
+  <p>Email: bukkyrealestate@gmail.com</p>
+  <p>Phone: 08123456789</p>
+  <p>You can get in touch with us via email or phone, and our team will assist you promptly with any inquiries or property visits.</p>
+</section>
+
+<footer>
+  <p>&copy; 2026 Bukky Real Estate. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
